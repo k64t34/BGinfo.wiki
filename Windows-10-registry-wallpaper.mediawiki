@@ -1,9 +1,7 @@
-HKEY_CURRENT_USER\Control Panel\Desktop
-
-Wallpaper  
-TileWallpaper  
-WallpaperStyle  
-
+<code>HKEY_CURRENT_USER\Control Panel\Desktop</code><br>
+Wallpaper REG_SZ<br>
+TileWallpaper REG_SZ<br>
+WallpaperStyle REG_SZ<br>
 
 {|
 |-
