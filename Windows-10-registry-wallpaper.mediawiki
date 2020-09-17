@@ -1,0 +1,14 @@
+<code>HKEY_CURRENT_USER\Control Panel\Desktop</code><br>
+Wallpaper REG_SZ<br>
+TileWallpaper REG_SZ<br>
+WallpaperStyle REG_SZ<br>
+<table>
+<tr><td>WallpaperStyle</td><td>TileWallpaper</td><td>Wallpaper </td><td>Description</td></tr>
+<tr><td>0</td><td>0</td><td>empty</td><td>Color / Сплошной цвет</td></tr>
+<tr><td>0</td><td>0</td><td>fullpath</td><td>Center / По центру</td></tr>
+<tr><td>0</td><td>1</td><td>fullpath</td><td>Tile / Замостить</td></tr>
+<tr><td>22</td><td>0</td><td>fullpath</td><td>Stretch / Расширение</td></tr>
+<tr><td>2</td><td>0</td><td>fullpath</td><td>Span / Растянуть</td></tr>
+<tr><td>6</td><td>0</td><td>fullpath</td><td>Fit / По размеру</td></tr>
+<tr><td>10</td><td>0</td><td>fullpath</td><td>Fill / Заполнение</td></tr>
+</table>
