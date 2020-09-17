@@ -12,7 +12,9 @@ WallpaperStyle REG_SZ<br>
 <tr><td>6</td><td>0</td><td>fullpath</td><td>Fit / По размеру</td></tr>
 <tr><td>10</td><td>0</td><td>fullpath</td><td>Fill / Заполнение</td></tr>
 </table>
+<br>
 <table>
 <tr><td>Center</td></tr>
 <tr><td><img src="https://github.com/k64t34/BGinfo/blob/master/FAQ/Wallpaper.style/Center.jpg"></td></tr>
 </table>
+
