@@ -15,6 +15,6 @@ WallpaperStyle REG_SZ<br>
 <br>
 <table>
 <tr><td>Center</td></tr>
-<tr><td><img src="https://github.com/k64t34/BGinfo/blob/master/FAQ/Wallpaper.style/Center.jpg?raw=true"></td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Center.jpg"></td></tr>
 </table>
 
