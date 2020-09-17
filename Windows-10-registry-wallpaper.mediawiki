@@ -17,9 +17,9 @@ WallpaperStyle REG_SZ<br>
 |-
 |            2          ||     0        ||       fullpath    ||    Span / Растянуть
 |-
-|            6         ||      0        ||       +     ||    Fit / По размеру
+|            6         ||      0        ||       fullpath     ||    Fit / По размеру
 |-
-|            10        ||      0        ||       +     ||     Fill / Заполнение   
+|            10        ||      0        ||       fullpath     ||     Fill / Заполнение   
 |}
 
 
