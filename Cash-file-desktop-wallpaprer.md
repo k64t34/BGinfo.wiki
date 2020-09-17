@@ -6,6 +6,7 @@ TranscodedWallpaper
 
 CachedImage_2560_1440_POS4.jpg 
 
+APPDATA=C:\Users\<User>\AppData\Roaming
 
 ***
 
