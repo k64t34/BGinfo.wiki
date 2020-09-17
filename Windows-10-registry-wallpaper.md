@@ -23,5 +23,5 @@ WallpaperStyle REG_SZ<br>
 |}
 
 Center 
-![](https://github.com/k64t34/BGinfo/blob/master/FAQ/Images/wXGA_1440x960-%D0%9F%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83.jpg)
+
 
