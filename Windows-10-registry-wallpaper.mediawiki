@@ -22,4 +22,6 @@ WallpaperStyle REG_SZ<br>
 |            10        ||      0        ||       fullpath     ||     Fill / Заполнение   
 |}
 
+Center 
+
 
