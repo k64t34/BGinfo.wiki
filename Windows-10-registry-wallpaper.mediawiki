@@ -13,8 +13,5 @@ WallpaperStyle REG_SZ<br>
 <tr><td>10</td><td>0</td><td>fullpath</td><td>Fill / Заполнение</td></tr>
 </table>
 <br>
-<table>
-<tr><td>Center</td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Center.jpg"></td></tr>
-</table>
-
+Center<br>
+<img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Center.jpg">
