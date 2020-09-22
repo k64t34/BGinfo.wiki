@@ -10,7 +10,7 @@ WallpaperStyle REG_SZ<br>
 <tr><td>0</td><td>0</td><td>fullpath</td><td>Center / По центру</td><td>100%</td><td>1:1</td></tr>
 <tr><td>0</td><td>1</td><td>fullpath</td><td>Tile / Замостить</td><td>100%</td><td>1:1</td></tr>
 <tr><td>22</td><td>0</td><td>fullpath</td><td>Stretch / Расширение</td><td></td><td></td></tr>
-<tr><td>2</td><td>0</td><td>fullpath</td><td>Span / Растянуть</td><td>-</td><td>-</td></tr>
+<tr><td>2</td><td>0</td><td>fullpath</td><td>Span / Растянуть</td><td>&mdash;</td><td>&mdash;</td></tr>
 <tr><td>6</td><td>0</td><td>fullpath</td><td>Fit / По размеру</td><td></td><td></td></tr>
 <tr><td>10</td><td>0</td><td>fullpath</td><td>Fill / Заполнение</td><td></td><td></td></tr>
 </table>
