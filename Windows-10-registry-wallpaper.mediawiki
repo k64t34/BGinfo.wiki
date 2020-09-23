@@ -3,7 +3,7 @@ Wallpaper REG_SZ<br>
 TileWallpaper REG_SZ<br>
 WallpaperStyle REG_SZ<br>
 <table>
-<tr><td>WallpaperStyle</td><td>TileWallpaper</td><td>Wallpaper </td><td>Description</td><td>Scale</td><td>Ratio</td></tr>
+<tr><th>WallpaperStyle</th><th>TileWallpaper</th><th>Wallpaper </th><th>Description</th><th>Scale</th><th>Ratio</th></tr>
 <tr><td>0</td><td>0</td><td>empty</td><td>Color / Сплошной цвет<br><code>HKEY_CURRENT_USER\Control Panel\Colors</code><br>Background REG_SZ "1 2 3"
 <br>
 </td><td></td><td></td></tr>
