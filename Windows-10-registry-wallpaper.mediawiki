@@ -15,7 +15,7 @@ WallpaperStyle REG_SZ<br>
 <tr><td>10</td><td>0</td><td>fullpath</td><td>Fill / Заполнение</td><td>&mdash;</td><td>1:1</td></tr>
 </table>
 Defult style is Fill / Заполнение<br>
-Any style will reset to Fill<br>
+Any style will reset to Fill by DesktopBGInfo.exe<br>
 <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Center.jpg">
 <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Span.jpg">
 <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Fit.jpg">
