@@ -1,22 +1,90 @@
-<code>HKEY_CURRENT_USER\Control Panel\Desktop</code><br>
-Wallpaper REG_SZ<br>
-TileWallpaper REG_SZ<br>
-WallpaperStyle REG_SZ<br>
+<p><code>HKEY_CURRENT_USER\Control Panel\Desktop</code><br /> Wallpaper REG_SZ<br /> TileWallpaper REG_SZ<br /> WallpaperStyle REG_SZ</p>
 <table>
-<tr><th>WallpaperStyle</th><th>TileWallpaper</th><th>Wallpaper </th><th>Description</th><th>Scale</th><th>Ratio</th></tr>
-<tr><td>0</td><td>0</td><td>empty</td><td>Color / Сплошной цвет<br><code>HKEY_CURRENT_USER\Control Panel\Colors</code><br>Background REG_SZ "1 2 3"
-<br>
-</td><td></td><td></td></tr>
-<tr><td>0</td><td>0</td><td>fullpath</td><td>Center / По центру</td><td>100%</td><td>1:1</td></tr>
-<tr><td>0</td><td>1</td><td>fullpath</td><td>Tile / Замостить</td><td>100%</td><td>1:1</td></tr>
-<tr><td>22</td><td>0</td><td>fullpath</td><td>Stretch / Расширение</td><td></td><td></td></tr>
-<tr><td>2</td><td>0</td><td>fullpath</td><td>Span / Растянуть</td><td>&mdash;</td><td>&mdash;</td></tr>
-<tr><td>6</td><td>0</td><td>fullpath</td><td>Fit / По размеру</td><td>&mdash;</td><td>1:1</td></tr>
-<tr><td>10</td><td>0</td><td>fullpath</td><td>Fill / Заполнение</td><td>&mdash;</td><td>1:1</td></tr>
+<tbody>
+<tr>
+<th>WallpaperStyle</th>
+<th>TileWallpaper</th>
+<th>Wallpaper</th>
+<th>Description</th>
+<th>Scale</th>
+<th>Ratio</th>
+<th>Create new image</th>
+<th>Fill color</th>
+<th>Calc source rectangle</th>
+<th>Calc target rectangle</th>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>empty</td>
+<td>Color / Сплошной цвет<br /><code>HKEY_CURRENT_USER\Control Panel\Colors</code><br />Background REG_SZ "1 2 3"</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>+</td>
+<td>+</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>fullpath</td>
+<td>Center / По центру</td>
+<td>100%</td>
+<td>1:1</td>
+<td>+</td>
+<td>+</td>
+<td>+</td>
+<td>+</td>
+</tr>
+<tr>
+<td>0</td>
+<td>1</td>
+<td>fullpath</td>
+<td>Tile / Замостить</td>
+<td>100%</td>
+<td>1:1</td>
+<td>+</td>
+<td>-</td>
+<td>-/ last row and column only +</td>
+<td>-/ last row and column only +</td>
+</tr>
+<tr>
+<td>22</td>
+<td>0</td>
+<td>fullpath</td>
+<td>Stretch / Расширение</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>+</td>
+<td>-</td>
+<td>+</td>
+<td>+</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0</td>
+<td>fullpath</td>
+<td>Span / Растянуть</td>
+<td>&mdash;</td>
+<td>&mdash;</td>
+</tr>
+<tr>
+<td>6</td>
+<td>0</td>
+<td>fullpath</td>
+<td>Fit / По размеру</td>
+<td>&mdash;</td>
+<td>1:1</td>
+</tr>
+<tr>
+<td>10</td>
+<td>0</td>
+<td>fullpath</td>
+<td>Fill / Заполнение</td>
+<td>&mdash;</td>
+<td>1:1</td>
+</tr>
+</tbody>
 </table>
-Defult style is Fill / Заполнение<br>
-Any style will reset to Fill by DesktopBGInfo.exe<br>
-<img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Center.jpg">
-<img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Span.jpg">
-<img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Fit.jpg">
-<img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Fill.jpg">
+<p>Defult style is Fill / Заполнение<br /> Any style will reset to Fill by DesktopBGInfo.exe<br /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Center.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Span.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Fit.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Fill.jpg" /></p>
