@@ -9,7 +9,7 @@
 <th>Scale</th>
 <th>Ratio</th>
 <th>Create new image</th>
-<th>Fill color</th>
+<th>Fill image with color</th>
 <th>Calc source rectangle</th>
 <th>Calc target rectangle</th>
 </tr>
@@ -24,6 +24,7 @@
 <td>+</td>
 <td>-</td>
 <td>-</td>
+
 </tr>
 <tr>
 <td>0</td>
@@ -56,10 +57,7 @@
 <td>Stretch / Расширение</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
-<td>+</td>
-<td>-</td>
-<td>+</td>
-<td>+</td>
+<td>???</td>
 </tr>
 <tr>
 <td>2</td>
@@ -68,6 +66,10 @@
 <td>Span / Растянуть</td>
 <td>&mdash;</td>
 <td>&mdash;</td>
+<td>+</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
 </tr>
 <tr>
 <td>6</td>
@@ -76,6 +78,10 @@
 <td>Fit / По размеру</td>
 <td>&mdash;</td>
 <td>1:1</td>
+<td>+</td>
+<td>+</td>
+<td>-</td>
+<td>+</td>
 </tr>
 <tr>
 <td>10</td>
@@ -84,7 +90,11 @@
 <td>Fill / Заполнение</td>
 <td>&mdash;</td>
 <td>1:1</td>
+<td>+</td>
+<td>-</td>
+<td>+</td>
+<td>-</td>
 </tr>
 </tbody>
 </table>
-<p>Defult style is Fill / Заполнение<br /> Any style will reset to Fill by DesktopBGInfo.exe<br /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Center.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Span.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Fit.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Fill.jpg" /></p>
+<p>Defult style is Fill / Заполнение<br /> Any wallpaprer style will reset to Fill by DesktopBGInfo.exe<br /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Center.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Span.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Fit.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Fill.jpg" /></p>
