@@ -3,11 +3,11 @@ Wallpaper REG_SZ<br>
 TileWallpaper REG_SZ<br>
 WallpaperStyle REG_SZ<br>
 <table>
-<tr><th>WallpaperStyle</th><th>TileWallpaper</th><th>Wallpaper </th><th>Description</th><th>Scale</th><th>Ratio</th></tr>
+<tr><th>WallpaperStyle</th><th>TileWallpaper</th><th>Wallpaper </th><th>Description</th><th>Scale</th><th>Ratio</th><th>Migrate</th></tr>
 <tr><td>0</td><td>0</td><td>empty</td><td>Color / Сплошной цвет<br><code>HKEY_CURRENT_USER\Control Panel\Colors</code><br>Background REG_SZ "1 2 3"
 <br>
-</td><td></td><td></td></tr>
-<tr><td>0</td><td>0</td><td>fullpath</td><td>Center / По центру</td><td>100%</td><td>1:1</td></tr>
+</td><td></td><td></td><td>Fill</td></tr>
+<tr><td>0</td><td>0</td><td>fullpath</td><td>Center / По центру</td><td>100%</td><td>1:1</td><td>Fill</td></tr>
 <tr><td>0</td><td>1</td><td>fullpath</td><td>Tile / Замостить</td><td>100%</td><td>1:1</td></tr>
 <tr><td>22</td><td>0</td><td>fullpath</td><td>Stretch / Расширение</td><td></td><td></td></tr>
 <tr><td>2</td><td>0</td><td>fullpath</td><td>Span / Растянуть</td><td>&mdash;</td><td>&mdash;</td></tr>
