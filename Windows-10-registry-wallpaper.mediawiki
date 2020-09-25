@@ -91,4 +91,5 @@
 </tr>
 </tbody>
 </table>
-<p>Defult style is Fill / Заполнение<br /> Any wallpaprer style will reset to Fill by DesktopBGInfo.exe<br /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Center.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Span.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Fit.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Fill.jpg" /></p>
+<p>Defult style is Fill / Заполнение<br /> Any wallpaprer style will reset to Fill by DesktopBGInfo.exe<br /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Center.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Span.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Fit.jpg" /> <img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/Fill.jpg" /></p><img src="https://raw.githubusercontent.com/k64t34/BGinfo/master/FAQ/Wallpaper.style/CalculateSizeForFILLwallpaperStyle.jpg">
+ 
